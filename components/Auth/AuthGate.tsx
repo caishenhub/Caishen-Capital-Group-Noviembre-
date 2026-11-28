@@ -145,8 +145,8 @@ const AuthGate: React.FC<{ children: React.ReactNode }> = ({ children }) => {
     <div 
       className="fixed inset-0 z-[9999] flex items-center justify-center p-6 overflow-hidden bg-accent bg-cover bg-center transition-opacity duration-1000"
       style={{ 
-        backgroundImage: "url('https://i.ibb.co/HL7RGf9F/Chat-GPT-Image-8-ene-2026-10-46-40-p-m.png')",
-        background: "linear-gradient(rgba(29, 28, 45, 0.4), rgba(29, 28, 45, 0.4)), #1d1c2d url('https://i.ibb.co/HL7RGf9F/Chat-GPT-Image-8-ene-2026-10-46-40-p-m.png')",
+        backgroundImage: "url('/assets/login-bg.png')",
+        background: "linear-gradient(rgba(29, 28, 45, 0.4), rgba(29, 28, 45, 0.4)), #1d1c2d url('/assets/login-bg.png')",
         backgroundSize: "cover",
         backgroundPosition: "center"
       }}
@@ -156,10 +156,9 @@ const AuthGate: React.FC<{ children: React.ReactNode }> = ({ children }) => {
       <div className="relative w-full max-w-[400px] bg-white rounded-[32px] md:rounded-[40px] shadow-2xl border border-white/20 p-8 md:p-10 space-y-6 md:space-y-8 animate-in fade-in zoom-in-95 duration-700">
         <div className="flex flex-col items-center text-center space-y-4 md:space-y-6">
           <img 
-            src="https://i.ibb.co/zT3RhhT9/CAISHEN-NO-FONDO-AZUL-1.png" 
+            src="/assets/logo-ccg.png" 
             alt="Caishen Capital Group" 
             className="h-20 md:h-28 w-auto object-contain" 
-            referrerPolicy="no-referrer"
           />
           <div className="space-y-1">
             <h1 className="text-xl md:text-2xl font-black text-accent tracking-tighter uppercase">Portal Accionistas</h1>

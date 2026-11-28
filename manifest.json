@@ -5,19 +5,19 @@
   "description": "Plataforma de gestión financiera institucional para accionistas de CCG.",
   "icons": [
     {
-      "src": "https://i.ibb.co/LzqxpgRh/cropped-CAISHEN-22-300x300.png",
+      "src": "/assets/icon-ccg.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://i.ibb.co/LzqxpgRh/cropped-CAISHEN-22-300x300.png",
+      "src": "/assets/icon-ccg.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://i.ibb.co/LzqxpgRh/cropped-CAISHEN-22-300x300.png",
+      "src": "/assets/icon-ccg.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -31,14 +31,14 @@
   "categories": ["finance", "business"],
   "screenshots": [
     {
-      "src": "https://i.ibb.co/HL7RGf9F/Chat-GPT-Image-8-ene-2026-10-46-40-p-m.png",
+      "src": "/assets/login-bg.png",
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide",
       "label": "Login Institucional"
     },
     {
-      "src": "https://i.ibb.co/HL7RGf9F/Chat-GPT-Image-8-ene-2026-10-46-40-p-m.png",
+      "src": "/assets/login-bg.png",
       "sizes": "720x1280",
       "type": "image/png",
       "form_factor": "narrow",
